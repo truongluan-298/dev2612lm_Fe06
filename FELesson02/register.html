@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký học viên</title>
+</head>
+<body>
+    <form  method="get">
+        <fieldset>
+            <legend>Thông tin cá nhân</legend>
+            <label>Họ tên
+                <input name = "ten" value="Luân">
+            </label><br>
+            <label>Email
+                <input type="email" name ="email">
+            </label><br>
+            <label>Mật khẩu
+                <input type="password" name ="password">
+            </label><br>
+            <label>Số điện thoại
+                <input type="tel" name ="tel">
+            </label><br>
+            <label>Ngày sinh
+                <input type="date" name ="date">
+            </label>
+        </fieldset>
+        <fieldset>
+            <legend>Khóa học</legend>
+            <label for="khoa">Khóa học</label>
+            <select name="khoa" id="khoa">
+                <option value="">--Chọn--</option>
+                <optgroup label="Frontend">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                </optgroup>
+            </select><br>
+            <label for="number">Số giờ học</label>
+            <input type="number" name="number" id="number" value="6"><br>
+            <label for="range">Độ tự tin</label>
+            <input type="range" name="range" id="range" min="0" max="10"><br>
+            <label for="color">Màu yêu thích</label>
+            <input type="color" name="color" id="color" value="green">
+        </fieldset>
+        <fieldset>
+            <legend>Hình thức học</legend>
+            <label for="offline">Trực tiếp</label>
+            <input type="radio" name="hinhthuchoc" id="offline">
+        <label for="online">Online</label>
+            <input type="radio" name="hinhthuchoc" id="online">
+        </fieldset>
+        <fieldset>
+            <legend>Em đã biết</legend>
+            <label for="html">HTML</label>
+            <input type="checkbox" name="dabiet" id="html">
+            <label for="css">CSS</label>
+            <input type="checkbox" name="dabiet" id="css">
+            <label for="js">Java Script</label>
+            <input type="checkbox" name="dabiet" id="js">
+        </fieldset>
+        <fieldset>
+            <textarea name="ghichu" id="ghichu" rows="5" cols="50"></textarea>
+            <br>
+            <button type="submit">Đăng ký</button>
+            <button type="reset">Nhập lại</button>
+        </fieldset>
+    </form>
+</body>
+</html>

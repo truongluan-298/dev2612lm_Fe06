@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo tài khoản</title>
+</head>
+<body>
+    <form method="get">
+        <label for="user">Tên đăng nhập</label>
+        <input type="text" id = "user" name = "user" required pattern="[a-z0-9_]{4,9}" aria-describedby="goi-y">
+        <p id ="goi-y">4-20 ký tự: chũ thường, số hoặc dấu gạch dưới.</p>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required><br>
+        <label for="mk">Mật khẩu</label>
+        <input type="password" name="mk" id="mk" required minlength="8" autocomplete="new-password"> <br>
+        <label for="tuoi">Tuổi</label>
+        <input type="number" name="tuoi" id="tuoi" min = 1 max = 60 step="1"><br>
+<label for="malop">Mã lớp</label>
+<input type="text" id = "ma" name ="ma" value="FE2026" readonly><br>
+<label >
+    <input type="checkbox" name="dongy" id="dongy" required> Đồng ý điều khoản<br>
+</label>
+<button type="submit">Tạo tài khoản</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form nộp CV</title>
+</head>
+<body>
+    <form action="/nop-cv" method="post" enctype="multipart/form-data"
+            autocomplete="on" target="_blank">
+        <label for ="ten">Họ tên</label>
+        <input id = "ten" name = "ten" autocomplete="name"> <br>
+        <label for = "cv">Tệp CV(PDF)</label>
+        <input type="file" id = "cv" name = "cv" accept=".pdf"><br>
+        <button type="submit">Nộp</button>
+    </form>
+</body>
+</html>
