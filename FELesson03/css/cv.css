@@ -1,0 +1,25 @@
+/*3 Bộ chọn, màu và chữ*/
+.cv__name {
+    margin: 0;
+    font-size: 1.75rem;
+    color: #fff;
+}
+.cv__role{
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.skills {
+    padding: 0;
+    list-style: none;
+}
+.skills li {
+    padding: 4px 8px;
+}
+.skills li:nth-child(odd){
+    background: #fff;
+}
+.skills li::before{
+    content: "✔";
+    color: var(--teal);
+}

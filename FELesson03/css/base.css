@@ -1,0 +1,40 @@
+/*1.Biến dùng chung cho cả website */
+:root {
+    --primary: #7a1f5c;
+    --accent:#F2a93b;
+    --teal: #12705f;
+    --text:#1f1a24;
+    --bg-soft:#faf3f8;
+    --space:16px;
+    --radius:10px;
+}
+/*2.Mặc định cho cả trang*/
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: var(--space);
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text);    
+}
+h1,
+h2,
+h3{
+    line-height: 1.25;
+    color: var(--primary);
+}
+a{
+    color: var(--primary);
+}
+a:hover{
+    color: var(--teal);
+}
+a:focus-visible{
+    outline: 3px solid var(--teal);
+    outline-offset: 2px;
+}

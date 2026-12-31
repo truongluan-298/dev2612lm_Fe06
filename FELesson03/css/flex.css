@@ -1,0 +1,63 @@
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px var(--space);
+    border-radius: var(--radius);
+    background: var(--primary);
+}
+.header__logo {
+    color: #fff;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.menu a {
+    color: #fff;
+}
+.menu a:focus-visible {
+    outline-color: var(--accent);
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 180px;
+    margin: var(--space) 0;
+    border-radius: var(--radius);
+    background: var(--bg-soft);
+    text-align: center;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.card {
+    display: flex;
+    flex: 1 1 200px;
+    flex-direction: column;
+    padding: var(--space);
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+}
+.card a {
+    margin-top: auto;
+}
+.footer {
+    display:  flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: var(--space);
+    border-top: 1px solid #ddd;
+}
+.footer__nav {
+    display: flex;
+    gap: var(--space);
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3.2. Thí nghiệm cascade và specificity</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #12705F;
+            padding: 16px;
+        }
+        
+        .box p {
+            color: purple;
+        } 
+        p.note {
+            color: #B45309;
+        }
+        #warn {
+            color: red;
+        }
+        .note {
+            color: green;
+        }   
+        p {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Ai thắng?</h1>
+        <p>Đoạn 1: chỉ có bộ chọn thẻ.</p>
+        <p class = "note">Đoạn 2: có class note</p>
+        <p class = "note" id ="warn">Đoạn 3 có class và id</p>
+        <div class = "box">
+            <p class = "note">Đoạn 4: nằm trong .box có class note</p>
+            <span>Đoạn 5: thẻ span không có quy tắc riêng</span>
+        </div>
+    </main>
+</body>
+</html>
